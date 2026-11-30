@@ -2,7 +2,11 @@
 body {
   font-family: "Comic Sans MS", "Comic Sans", cursive;
   color: #ffffff;
-  background: #0A0F1E;
+  background-color: #0A0F1E;
+  background-image:
+    linear-gradient(rgba(10, 15, 30, 0.82), rgba(10, 15, 30, 0.82)),
+    url('strawberry.svg');
+  background-size: auto, 220px 220px;
   line-height: 1.5;
 }
 
