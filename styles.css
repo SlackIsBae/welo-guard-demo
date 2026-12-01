@@ -2,13 +2,13 @@
 body {
   font-family: "Comic Sans MS", "Comic Sans", cursive;
   color: #ffffff;
-  background-color: #0A0F1E;
-  /* Flying squirrel background: inline SVG tile of gliding squirrels (patagium spread,
-     flat bushy tail) in slate blue at 12% opacity so the navy stays dominant and all
-     body text keeps WCAG AA contrast */
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='440' viewBox='0 0 440 440'%3E%3Cdefs%3E%3Cg id='s'%3E%3Cpath d='M43 90C33 98 30 112 34 124C37 134 44 141 50 143C56 141 63 134 66 124C70 112 67 98 57 90Z' fill='%234F6B8F'/%3E%3Cpath d='M50 96C45 106 44 120 50 134C56 120 55 106 50 96Z' fill='%236283AC'/%3E%3Cpath d='M50 30C38 31 22 33 9 39Q19 52 15 64Q20 77 13 90C26 88 40 92 50 95C60 92 74 88 87 90Q80 77 85 64Q81 52 91 39C78 33 62 31 50 30Z' fill='%233F5A7E'/%3E%3Cpath d='M9 39Q19 52 15 64Q20 77 13 90M91 39Q81 52 85 64Q80 77 87 90' fill='none' stroke='%237FA6D6' stroke-width='1.6' stroke-linecap='round'/%3E%3Cg fill='%235A7BA3'%3E%3Cellipse cx='9' cy='39' rx='4.5' ry='3.2'/%3E%3Cellipse cx='91' cy='39' rx='4.5' ry='3.2'/%3E%3Cellipse cx='13' cy='90' rx='4.5' ry='3.2'/%3E%3Cellipse cx='87' cy='90' rx='4.5' ry='3.2'/%3E%3C/g%3E%3Cellipse cx='50' cy='62' rx='14' ry='28' fill='%235A7BA3'/%3E%3Cellipse cx='50' cy='64' rx='7.5' ry='18' fill='%239FBCE0'/%3E%3Cellipse cx='40' cy='11' rx='4.5' ry='6.5' transform='rotate(-22 40 11)' fill='%236A8BB3'/%3E%3Cellipse cx='60' cy='11' rx='4.5' ry='6.5' transform='rotate(22 60 11)' fill='%236A8BB3'/%3E%3Cellipse cx='50' cy='22' rx='13' ry='12' fill='%236A8BB3'/%3E%3Cellipse cx='50' cy='27' rx='7' ry='5' fill='%239FBCE0'/%3E%3Ccircle cx='44.5' cy='20' r='3.4' fill='%230A0F1E'/%3E%3Ccircle cx='55.5' cy='20' r='3.4' fill='%230A0F1E'/%3E%3Cellipse cx='50' cy='25.5' rx='1.9' ry='1.4' fill='%231A2438'/%3E%3C/g%3E%3C/defs%3E%3Cg opacity='0.12'%3E%3Cuse href='%23s' transform='translate(40 40) rotate(-18 50 72) scale(0.9)'/%3E%3Cuse href='%23s' transform='translate(285 30) rotate(24 50 72) scale(0.55)'/%3E%3Cuse href='%23s' transform='translate(300 230) rotate(-32 50 72) scale(0.8)'/%3E%3Cuse href='%23s' transform='translate(115 265) rotate(14 50 72) scale(0.65)'/%3E%3Cuse href='%23s' transform='translate(205 150) rotate(38 50 72) scale(0.42)'/%3E%3Cuse href='%23s' transform='translate(45 235) rotate(-48 50 72) scale(0.4)'/%3E%3C/g%3E%3C/svg%3E");
-  background-size: 440px 440px;
-  background-repeat: repeat;
+  background-color: #1E4FA3;
+  /* Blue page background with the flying squirrel tile on top: inline SVG of gliding
+     squirrels (patagium spread, flat bushy tail) recolored in pale blue at 9% opacity so
+     they read against the blue while all text on the page keeps WCAG AA contrast */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='440' height='440' viewBox='0 0 440 440'%3E%3Cdefs%3E%3Cg id='s'%3E%3Cpath d='M43 90C33 98 30 112 34 124C37 134 44 141 50 143C56 141 63 134 66 124C70 112 67 98 57 90Z' fill='%23B5CDEE'/%3E%3Cpath d='M50 96C45 106 44 120 50 134C56 120 55 106 50 96Z' fill='%23C8DBF4'/%3E%3Cpath d='M50 30C38 31 22 33 9 39Q19 52 15 64Q20 77 13 90C26 88 40 92 50 95C60 92 74 88 87 90Q80 77 85 64Q81 52 91 39C78 33 62 31 50 30Z' fill='%23A9C4EA'/%3E%3Cpath d='M9 39Q19 52 15 64Q20 77 13 90M91 39Q81 52 85 64Q80 77 87 90' fill='none' stroke='%23DCE8FA' stroke-width='1.6' stroke-linecap='round'/%3E%3Cg fill='%23C2D7F2'%3E%3Cellipse cx='9' cy='39' rx='4.5' ry='3.2'/%3E%3Cellipse cx='91' cy='39' rx='4.5' ry='3.2'/%3E%3Cellipse cx='13' cy='90' rx='4.5' ry='3.2'/%3E%3Cellipse cx='87' cy='90' rx='4.5' ry='3.2'/%3E%3C/g%3E%3Cellipse cx='50' cy='62' rx='14' ry='28' fill='%23C2D7F2'/%3E%3Cellipse cx='50' cy='64' rx='7.5' ry='18' fill='%23E3EEFC'/%3E%3Cellipse cx='40' cy='11' rx='4.5' ry='6.5' transform='rotate(-22 40 11)' fill='%23CFE0F7'/%3E%3Cellipse cx='60' cy='11' rx='4.5' ry='6.5' transform='rotate(22 60 11)' fill='%23CFE0F7'/%3E%3Cellipse cx='50' cy='22' rx='13' ry='12' fill='%23CFE0F7'/%3E%3Cellipse cx='50' cy='27' rx='7' ry='5' fill='%23E3EEFC'/%3E%3Ccircle cx='44.5' cy='20' r='3.4' fill='%230A0F1E'/%3E%3Ccircle cx='55.5' cy='20' r='3.4' fill='%230A0F1E'/%3E%3Cellipse cx='50' cy='25.5' rx='1.9' ry='1.4' fill='%231A2438'/%3E%3C/g%3E%3C/defs%3E%3Cg opacity='0.09'%3E%3Cuse href='%23s' transform='translate(40 40) rotate(-18 50 72) scale(0.9)'/%3E%3Cuse href='%23s' transform='translate(285 30) rotate(24 50 72) scale(0.55)'/%3E%3Cuse href='%23s' transform='translate(300 230) rotate(-32 50 72) scale(0.8)'/%3E%3Cuse href='%23s' transform='translate(115 265) rotate(14 50 72) scale(0.65)'/%3E%3Cuse href='%23s' transform='translate(205 150) rotate(38 50 72) scale(0.42)'/%3E%3Cuse href='%23s' transform='translate(45 235) rotate(-48 50 72) scale(0.4)'/%3E%3C/g%3E%3C/svg%3E"), linear-gradient(180deg, #1E4FA3 0%, #1A428F 100%);
+  background-size: 440px 440px, 100% 100%;
+  background-repeat: repeat, no-repeat;
   line-height: 1.5;
 }
 
@@ -59,7 +59,7 @@ body {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #6B7A99;
+  color: #D3DEF0;
   margin-bottom: 16px;
 }
 .hero__headline {
@@ -71,7 +71,7 @@ body {
 }
 .hero__subhead {
   font-size: 18px;
-  color: #A8B2C3;
+  color: #E6EEF9;
   max-width: 560px;
   margin: 0 auto 32px;
 }
@@ -92,12 +92,12 @@ body {
   border-bottom: 1px solid rgba(255,255,255,0.06);
   padding: 16px 24px;
   text-align: center;
-  color: #6B7A99;
+  color: #D3DEF0;
   font-size: 12px;
 }
 .proof-bar span {
   margin: 0 16px;
-  color: #A8B2C3;
+  color: #E6EEF9;
   font-size: 13px;
 }
 
@@ -113,7 +113,7 @@ body {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #1A8FFF;
+  color: #B8DDFF;
   margin-bottom: 12px;
 }
 .section__headline {
@@ -124,7 +124,7 @@ body {
 }
 .section__subhead {
   font-size: 16px;
-  color: #A8B2C3;
+  color: #E6EEF9;
   max-width: 520px;
   margin: 0 auto;
 }
@@ -194,10 +194,10 @@ body {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #1A8FFF;
+  color: #B8DDFF;
   margin-bottom: 12px;
 }
-.feature--teal .feature__eyebrow { color: #00C2CB; }
+.feature--teal .feature__eyebrow { color: #A0F0F3; }
 .feature__headline {
   font-size: 28px;
   font-weight: 700;
@@ -211,7 +211,7 @@ body {
 }
 .feature__bullets li {
   font-size: 15px;
-  color: #A8B2C3;
+  color: #E6EEF9;
   padding: 6px 0 6px 20px;
   position: relative;
 }
@@ -219,9 +219,9 @@ body {
   content: "✓";
   position: absolute;
   left: 0;
-  color: #1A8FFF;
+  color: #B8DDFF;
 }
-.feature--teal .feature__bullets li::before { color: #00C2CB; }
+.feature--teal .feature__bullets li::before { color: #A0F0F3; }
 .feature__quote {
   border-top: 1px solid #2A3A5C;
   padding-top: 20px;
@@ -230,7 +230,7 @@ body {
 .feature__quote-text {
   font-size: 14px;
   font-style: italic;
-  color: #A8B2C3;
+  color: #E6EEF9;
   margin-bottom: 10px;
 }
 .feature__quote-name {
@@ -240,7 +240,7 @@ body {
 }
 .feature__quote-title {
   font-size: 12px;
-  color: #6B7A99;
+  color: #D3DEF0;
 }
 .feature__media {
   flex: 1;
@@ -354,7 +354,7 @@ body {
 }
 .footer__copy {
   font-size: 12px;
-  color: #6B7A99;
+  color: #D3DEF0;
 }
 .footer__links {
   display: flex;
@@ -362,6 +362,6 @@ body {
 }
 .footer__links a {
   font-size: 13px;
-  color: #A8B2C3;
+  color: #E6EEF9;
   text-decoration: none;
 }
