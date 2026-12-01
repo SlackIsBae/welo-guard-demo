@@ -1,15 +1,16 @@
 /*
- * Light theme. Every text/background pair meets WCAG AA on the plain
- * cream background (#FFF8E1).
- *   ink    #2B1D0E  >= 11.9:1     muted  #5A4630  >= 6.5:1
- *   subtle #6B5233  >= 5.3:1      accent #9A3A08  >= 5.1:1
- *   teal   #00666F  >= 4.9:1      white on accent button 7.0:1
+ * Light holiday theme: cream base, festive red, evergreen and gold.
+ * Every text/background pair meets WCAG AA, including text over the
+ * darkest pixel of the snowflake/holly tile (worst pixel #E1C9B4: ink 10.2:1, muted 5.6:1, subtle 4.6:1, red 4.7:1, evergreen 5.0:1; white on red button 7.4:1).
  */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 body {
   font-family: "Comic Sans MS", "Comic Sans", cursive;
   color: #2B1D0E;
   background-color: #FFF8E1;
+  /* Holiday tile: gold snowflakes and a holly sprig, kept faint. */
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'%3E%3Cg transform='translate(62 66) scale(1)' stroke='%23C9A227' stroke-opacity='0.26' stroke-width='2.2' stroke-linecap='round' fill='none'%3E%3Cpath transform='rotate(0)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(60)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(120)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(180)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(240)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(300)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3C/g%3E%3Cg transform='translate(186 52) scale(0.6)' stroke='%23C9A227' stroke-opacity='0.24' stroke-width='2.2' stroke-linecap='round' fill='none'%3E%3Cpath transform='rotate(0)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(60)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(120)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(180)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(240)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(300)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3C/g%3E%3Cg transform='translate(70 190) scale(0.5)' stroke='%23C9A227' stroke-opacity='0.22' stroke-width='2.2' stroke-linecap='round' fill='none'%3E%3Cpath transform='rotate(0)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(60)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(120)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(180)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(240)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3Cpath transform='rotate(300)' d='M0 0V-16M0-10l-5-5M0-10l5-5'/%3E%3C/g%3E%3Cg transform='translate(176 176)'%3E%3Cpath d='M0 0C6-12 22-14 30-6 24-4 26 2 20 4 22 8 14 10 0 0Z' fill='%232F6B45' fill-opacity='.12' transform='rotate(-20)'/%3E%3Cpath d='M0 0C6-12 22-14 30-6 24-4 26 2 20 4 22 8 14 10 0 0Z' fill='%232F6B45' fill-opacity='.12' transform='rotate(200) scale(1 -1)'/%3E%3Cg fill='%23C62828' fill-opacity='.16'%3E%3Ccircle cx='-2' cy='-4' r='4'/%3E%3Ccircle cx='5' cy='-2' r='4'/%3E%3Ccircle cx='1' cy='4' r='4'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  background-size: 240px 240px;
   line-height: 1.5;
 }
 
@@ -21,7 +22,10 @@ body {
   padding: 0 24px;
   height: 60px;
   border-bottom: 1px solid #F0DDAE;
-  background: #FFFCF0;
+  /* Thin red / gold / evergreen ribbon stripe along the top edge. */
+  background:
+    repeating-linear-gradient(90deg, #A61E22 0 28px, #D4A017 28px 34px, #1D5C3A 34px 62px, #D4A017 62px 68px) top / 100% 4px no-repeat,
+    #FFFCF0;
 }
 .nav__logo {
   font-size: 18px;
@@ -42,7 +46,7 @@ body {
 .nav__btn {
   display: inline-block;
   padding: 10px 20px;
-  background: #9A3A08;
+  background: #A61E22;
   color: #fff;
   text-decoration: none;
   border-radius: 6px;
@@ -52,10 +56,36 @@ body {
 
 /* HERO */
 .hero {
+  position: relative;
   text-align: center;
-  padding: 80px 24px 60px;
+  padding: 72px 24px 60px;
   border-bottom: 1px solid #F0DDAE;
   background: linear-gradient(180deg, #FFF0C2 0%, rgba(255, 240, 194, 0) 100%);
+}
+/* String of holiday lights hanging under the nav (static, no motion). */
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 26px;
+  background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='26' viewBox='0 0 96 26'%3E%3Cpath d='M0 2Q16 16 32 2Q48 16 64 2Q80 16 96 2' fill='none' stroke='%232F6B45' stroke-width='2'/%3E%3Crect x='13.5' y='8' width='5' height='4' rx='1' fill='%236B5233'/%3E%3Cellipse cx='16' cy='16.5' rx='4.2' ry='5.5' fill='%23C62828'/%3E%3Cellipse cx='14.7' cy='14.5' rx='1.2' ry='1.8' fill='%23fff' fill-opacity='.55'/%3E%3Crect x='45.5' y='8' width='5' height='4' rx='1' fill='%236B5233'/%3E%3Cellipse cx='48' cy='16.5' rx='4.2' ry='5.5' fill='%23D4A017'/%3E%3Cellipse cx='46.7' cy='14.5' rx='1.2' ry='1.8' fill='%23fff' fill-opacity='.55'/%3E%3Crect x='77.5' y='8' width='5' height='4' rx='1' fill='%236B5233'/%3E%3Cellipse cx='80' cy='16.5' rx='4.2' ry='5.5' fill='%232E7D32'/%3E%3Cellipse cx='78.7' cy='14.5' rx='1.2' ry='1.8' fill='%23fff' fill-opacity='.55'/%3E%3C/svg%3E") center top / 96px 26px repeat-x;
+  pointer-events: none;
+}
+/* "Happy Holidays" ribbon banner above the hero copy. */
+.hero::before {
+  content: "Happy Holidays from Welo Guard";
+  display: table;
+  margin: 0 auto 28px;
+  padding: 9px 34px;
+  background: #A61E22;
+  color: #FFFFFF;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  box-shadow: inset 0 2px 0 #D4A017, inset 0 -2px 0 #D4A017;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 14px) 50%, 100% 100%, 0 100%, 14px 50%);
 }
 .hero__eyebrow {
   font-size: 11px;
@@ -80,7 +110,7 @@ body {
 .hero__cta {
   display: inline-block;
   padding: 14px 32px;
-  background: #9A3A08;
+  background: #A61E22;
   color: #fff;
   text-decoration: none;
   border-radius: 8px;
@@ -116,7 +146,7 @@ body {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #9A3A08;
+  color: #A61E22;
   margin-bottom: 12px;
 }
 .section__headline {
@@ -142,7 +172,7 @@ body {
 }
 .card {
   background: #FFFDF7;
-  border: 1px solid #EED9A6;
+  border: 1px solid #E6CF8E;
   border-radius: 10px;
   padding: 24px;
   box-shadow: 0 1px 2px rgba(122, 82, 20, 0.06);
@@ -151,10 +181,10 @@ body {
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #9A3A08;
+  color: #A61E22;
   margin-bottom: 8px;
 }
-.card--sentinel .card__tag { color: #00666F; }
+.card--sentinel .card__tag { color: #1D5C3A; }
 .card__name {
   font-size: 18px;
   font-weight: 700;
@@ -169,10 +199,10 @@ body {
 }
 .card__link {
   font-size: 13px;
-  color: #9A3A08;
+  color: #A61E22;
   text-decoration: none;
 }
-.card--sentinel .card__link { color: #00666F; }
+.card--sentinel .card__link { color: #1D5C3A; }
 .card--wide {
   grid-column: span 2;
 }
@@ -198,10 +228,10 @@ body {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #9A3A08;
+  color: #A61E22;
   margin-bottom: 12px;
 }
-.feature--teal .feature__eyebrow { color: #00666F; }
+.feature--teal .feature__eyebrow { color: #1D5C3A; }
 .feature__headline {
   font-size: 28px;
   font-weight: 700;
@@ -223,11 +253,11 @@ body {
   content: "✓";
   position: absolute;
   left: 0;
-  color: #9A3A08;
+  color: #A61E22;
 }
-.feature--teal .feature__bullets li::before { color: #00666F; }
+.feature--teal .feature__bullets li::before { color: #1D5C3A; }
 .feature__quote {
-  border-top: 1px solid #EED9A6;
+  border-top: 1px solid #E6CF8E;
   padding-top: 20px;
   margin-top: 8px;
 }
@@ -251,7 +281,7 @@ body {
 }
 .feature__screen {
   background: #FFFFFF;
-  border: 1px solid #EED9A6;
+  border: 1px solid #E6CF8E;
   border-radius: 8px;
   overflow: hidden;
   box-shadow: 0 4px 14px rgba(122, 82, 20, 0.08);
@@ -287,7 +317,7 @@ body {
 
 .section-divider {
   height: 1px;
-  background: #EED9A6;
+  background: #E6CF8E;
   max-width: 960px;
   margin: 0 auto;
 }
@@ -301,7 +331,7 @@ body {
   max-width: 600px;
   margin: 0 auto;
   background: #FFFDF7;
-  border: 1px solid #EED9A6;
+  border: 1px solid #E6CF8E;
   border-radius: 12px;
   padding: 48px 32px;
   box-shadow: 0 2px 6px rgba(122, 82, 20, 0.06);
@@ -310,7 +340,7 @@ body {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #9A3A08;
+  color: #A61E22;
   margin-bottom: 12px;
 }
 .cta-card__headline {
@@ -338,7 +368,7 @@ body {
   font-weight: 600;
   text-decoration: none;
 }
-.btn--primary { background: #9A3A08; color: #fff; }
+.btn--primary { background: #A61E22; color: #fff; }
 .btn--outline { background: #FFFFFF; color: #2B1D0E; border: 1px solid #C9A85E; }
 
 /* FOOTER */
