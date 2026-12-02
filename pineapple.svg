@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="200" height="200" viewBox="0 0 200 200">
+  <defs>
+    <clipPath id="body">
+      <ellipse cx="0" cy="12" rx="20" ry="27"/>
+    </clipPath>
+    <g id="pineapple">
+      <!-- crown -->
+      <g fill="#3FA34D" stroke="#2C7A37" stroke-width="1" stroke-linejoin="round">
+        <path d="M0 -14 L-4 -40 L4 -16 Z"/>
+        <path d="M-3 -14 L-18 -34 L-8 -13 Z"/>
+        <path d="M3 -14 L18 -34 L8 -13 Z"/>
+        <path d="M-5 -13 L-24 -22 L-11 -10 Z"/>
+        <path d="M5 -13 L24 -22 L11 -10 Z"/>
+      </g>
+      <!-- body -->
+      <ellipse cx="0" cy="12" rx="20" ry="27" fill="#F2B632" stroke="#C98A12" stroke-width="1.5"/>
+      <!-- crosshatch -->
+      <g clip-path="url(#body)" stroke="#B87A0E" stroke-width="1.6" opacity="0.85">
+        <path d="M-40 -16 L40 64 M-40 -4 L40 76 M-40 -28 L40 52 M-40 -40 L40 40 M-40 -52 L40 28 M-40 8 L40 88"/>
+        <path d="M40 -16 L-40 64 M40 -4 L-40 76 M40 -28 L-40 52 M40 -40 L-40 40 M40 -52 L-40 28 M40 8 L-40 88"/>
+      </g>
+      <!-- highlight -->
+      <ellipse cx="-8" cy="2" rx="4" ry="9" fill="#FFE07A" opacity="0.55"/>
+    </g>
+  </defs>
+  <use xlink:href="#pineapple" href="#pineapple" transform="translate(50 60) rotate(-12)"/>
+  <use xlink:href="#pineapple" href="#pineapple" transform="translate(150 155) rotate(10)"/>
+</svg>

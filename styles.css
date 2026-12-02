@@ -2,7 +2,10 @@
 body {
   font-family: "Comic Sans MS", "Comic Sans", cursive;
   color: #ffffff;
-  background: #0A0F1E;
+  background:
+    linear-gradient(rgba(10, 15, 30, 0.72), rgba(10, 15, 30, 0.72)),
+    url("pineapple.svg") 0 0 / 200px 200px repeat,
+    #0A0F1E;
   line-height: 1.5;
 }
 
