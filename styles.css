@@ -359,3 +359,68 @@ body {
   color: #A8B2C3;
   text-decoration: none;
 }
+
+/* ZEBRA STRIPES
+   Organic black/white zebra pattern on the hero and CTA backdrops, with a
+   solid navy scrim/panel behind all text so contrast stays WCAG AA. */
+:root {
+  --zebra: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200' viewBox='0 0 200 200'><rect width='200' height='200' fill='%230A0F1E'/><path fill='%23EEF1F6' d='M6 0Q22 50 6 100T6 200L24 200Q18 150 24 100T24 0ZM46 0Q32 50 46 100T46 200L58 200Q68 150 58 100T58 0ZM80 0Q98 50 80 100T80 200L104 200Q100 150 104 100T104 0ZM126 0Q116 50 126 100T126 200L136 200Q150 150 136 100T136 0ZM156 0Q170 50 156 100T156 200L182 200Q174 150 182 100T182 0ZM30 70Q38 82 44 96Q36 90 30 70ZM112 140Q118 156 124 168Q114 160 112 140ZM188 30Q194 44 197 58Q190 50 188 30ZM64 150Q70 162 74 178Q66 168 64 150Z'/></svg>");
+  --zebra-bar: repeating-linear-gradient(-45deg, #EEF1F6 0 8px, #0A0F1E 8px 16px);
+}
+.nav {
+  border-bottom: 0;
+  position: relative;
+}
+.nav::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 4px;
+  background: var(--zebra-bar);
+}
+.hero {
+  background:
+    radial-gradient(ellipse 62% 72% at 50% 50%, #0A0F1E 58%, rgba(10,15,30,0.85) 72%, rgba(10,15,30,0) 100%),
+    var(--zebra) 0 0 / 200px 200px;
+}
+.section-divider {
+  height: 8px;
+  border-radius: 4px;
+  background: var(--zebra-bar);
+}
+.cta-section {
+  background: var(--zebra) 0 0 / 240px 240px;
+}
+.cta-card {
+  background: #111827;
+  border: 2px solid #EEF1F6;
+  box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+}
+.btn--outline {
+  border: 2px solid transparent;
+  background:
+    linear-gradient(#111827, #111827) padding-box,
+    var(--zebra-bar) border-box;
+}
+.footer {
+  border-top: 0;
+  position: relative;
+}
+.footer::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 4px;
+  background: var(--zebra-bar);
+}
+@media (max-width: 640px) {
+  .hero {
+    background:
+      linear-gradient(rgba(10,15,30,0.9), rgba(10,15,30,0.9)) center / calc(100% - 32px) calc(100% - 48px) no-repeat,
+      var(--zebra) 0 0 / 160px 160px;
+  }
+}
