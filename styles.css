@@ -1,4 +1,12 @@
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+/* Slack purple accent palette */
+:root {
+  --slack-purple: #4A154B;        /* Slack aubergine: button/band fills (white text 14:1) */
+  --slack-purple-light: #611f69;  /* hovers + gradients (white text 11:1) */
+  --slack-purple-tint: #C38FC8;   /* accent text on navy (7.3:1 on #0A0F1E, 6.8:1 on #111827) */
+  --slack-purple-border: #7A3D80; /* card/CTA borders */
+}
 body {
   font-family: "Comic Sans MS", "Comic Sans", cursive;
   color: #ffffff;
@@ -13,6 +21,7 @@ body {
   justify-content: space-between;
   padding: 0 24px;
   height: 60px;
+  border-top: 4px solid var(--slack-purple);
   border-bottom: 1px solid rgba(255,255,255,0.08);
   background: #0A0F1E;
 }
@@ -32,10 +41,12 @@ body {
   color: #A8B2C3;
   text-decoration: none;
 }
+.nav__links a:hover { color: var(--slack-purple-tint); }
 .nav__btn {
   display: inline-block;
   padding: 10px 20px;
-  background: #1A8FFF;
+  background: var(--slack-purple);
+  border: 1px solid var(--slack-purple-border);
   color: #fff;
   text-decoration: none;
   border-radius: 6px;
@@ -48,6 +59,7 @@ body {
   text-align: center;
   padding: 80px 24px 60px;
   border-bottom: 1px solid rgba(255,255,255,0.05);
+  background: radial-gradient(ellipse 70% 80% at 50% 0%, rgba(97,31,105,0.45), transparent 70%);
 }
 .hero__eyebrow {
   font-size: 11px;
@@ -72,7 +84,8 @@ body {
 .hero__cta {
   display: inline-block;
   padding: 14px 32px;
-  background: #1A8FFF;
+  background: linear-gradient(135deg, var(--slack-purple), var(--slack-purple-light));
+  border: 1px solid var(--slack-purple-border);
   color: #fff;
   text-decoration: none;
   border-radius: 8px;
@@ -107,7 +120,7 @@ body {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #1A8FFF;
+  color: var(--slack-purple-tint);
   margin-bottom: 12px;
 }
 .section__headline {
@@ -134,6 +147,7 @@ body {
 .card {
   background: #111827;
   border: 1px solid #2A3A5C;
+  border-top: 3px solid var(--slack-purple-light);
   border-radius: 10px;
   padding: 24px;
 }
@@ -141,9 +155,10 @@ body {
   font-size: 10px;
   text-transform: uppercase;
   letter-spacing: 0.08em;
-  color: #1A8FFF;
+  color: var(--slack-purple-tint);
   margin-bottom: 8px;
 }
+.card:hover { border-color: var(--slack-purple-border); }
 .card--sentinel .card__tag { color: #00C2CB; }
 .card__name {
   font-size: 18px;
@@ -159,10 +174,11 @@ body {
 }
 .card__link {
   font-size: 13px;
-  color: #1A8FFF;
+  color: var(--slack-purple-tint);
   text-decoration: none;
 }
 .card--sentinel .card__link { color: #00C2CB; }
+.card__link:hover { text-decoration: underline; }
 .card--wide {
   grid-column: span 2;
 }
@@ -188,7 +204,7 @@ body {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #1A8FFF;
+  color: var(--slack-purple-tint);
   margin-bottom: 12px;
 }
 .feature--teal .feature__eyebrow { color: #00C2CB; }
@@ -213,7 +229,7 @@ body {
   content: "✓";
   position: absolute;
   left: 0;
-  color: #1A8FFF;
+  color: var(--slack-purple-tint);
 }
 .feature--teal .feature__bullets li::before { color: #00C2CB; }
 .feature__quote {
@@ -288,8 +304,8 @@ body {
 .cta-card {
   max-width: 600px;
   margin: 0 auto;
-  background: #111827;
-  border: 1px solid #2A3A5C;
+  background: linear-gradient(180deg, rgba(74,21,75,0.35), #111827 60%);
+  border: 1px solid var(--slack-purple-border);
   border-radius: 12px;
   padding: 48px 32px;
 }
@@ -297,7 +313,7 @@ body {
   font-size: 11px;
   text-transform: uppercase;
   letter-spacing: 0.1em;
-  color: #1A8FFF;
+  color: var(--slack-purple-tint);
   margin-bottom: 12px;
 }
 .cta-card__headline {
@@ -325,8 +341,10 @@ body {
   font-weight: 600;
   text-decoration: none;
 }
-.btn--primary { background: #1A8FFF; color: #fff; }
+.btn--primary { background: linear-gradient(135deg, var(--slack-purple), var(--slack-purple-light)); color: #fff; border: 1px solid var(--slack-purple-border); }
+.nav__btn:hover, .hero__cta:hover, .btn--primary:hover { background: var(--slack-purple-light); }
 .btn--outline { background: transparent; color: #fff; border: 1px solid #2A3A5C; }
+.btn--outline:hover { border-color: var(--slack-purple-tint); }
 
 /* FOOTER */
 .footer {
